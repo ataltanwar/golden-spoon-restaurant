@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Menu - Golden Spoon</title>
+  <link rel="shortcut icon" href="Images/Main Images/favicon.png" type="image/x-icon">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&family=Noto+Serif:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"/>
+  <link rel="stylesheet" href="CSS/style.css" />
+</head>
+<body>
+
+<!-- ── NAVIGATION ── -->
+<nav>
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo"><img class="logo" src="Images/Main Images/GSLogo.png" alt="Golden Spoon Logo"></a>
+      <ul class="nav-links" id="site-nav">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html" class="active">Menu</a></li>
+        <li><a href="reservation.html">Reservations</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
+        <i class="fa-solid fa-bars" aria-hidden="true"></i>
+      </button>
+      <!-- <a href="reservation.html" class="nav-cta">Book a Table</a> -->
+    </div>
+  </nav>
+
+<main>
+
+<script>
+  const navInner = document.querySelector('.nav-inner');
+  const navToggle = document.querySelector('.nav-toggle');
+
+  if (navInner && navToggle) {
+    navToggle.addEventListener('click', () => {
+      const isOpen = navInner.classList.toggle('nav-open');
+      navToggle.setAttribute('aria-expanded', String(isOpen));
+    });
+
+    navInner.querySelectorAll('.nav-links a').forEach((link) => {
+      link.addEventListener('click', () => {
+        if (navInner.classList.contains('nav-open')) {
+          navInner.classList.remove('nav-open');
+          navToggle.setAttribute('aria-expanded', 'false');
+        }
+      });
+    });
+  }
+</script>
+
+  <!-- ── PAGE HEADER ── -->
+  <div class="page-header">
+    <h1>Our Menu</h1>
+    <p>A seasonal collection of dishes crafted with the finest ingredients, designed to delight every palate.</p>
+  </div>
+
+  <!-- ── STARTERS ── -->
+  <section class="section section-alt" id="starters">
+    <div class="section-inner">
+      <span class="section-eyebrow">To Begin</span>
+      <h2 class="section-title">Tasty  <span class="story">Starters</span> </h2>
+
+      <div class="menu-grid">
+        <article class="menu-card">
+          <div class="menu-card-img">
+            <img
+              src="Images/Dish Images/garlic.png" alt="Pacific Scallops"
+            />
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-row">
+              <h3>Garlic Bread</h3>
+              <span class="price">₹280</span>
+            </div>
+            <p>Pan-seared scallops, cauliflower silk, and blood orange reduction.</p>
+            <div class="tags">
+              <span class="tag">Fast Food</span>
+              <span class="tag">Bakery</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-card">
+          <div class="menu-card-img">
+            <img
+              src="Images/Dish Images/tomatotarlin.png" alt="Pacific Scallops"
+            />
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-row">
+              <h3>Heirloom Tomato Tartare</h3>
+              <span class="price">₹360</span>
+            </div>
+            <p>Freshly diced heirloom tomatoes, basil oil, burrata foam, and aged balsamic pearls.</p>
+            <div class="tags">
+              <span class="tag">Vegetarian</span>
+              <span class="tag">GF</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-card">
+          <div class="menu-card-img">
+            <img
+              src="Images/Dish Images/smokybeet.png" alt="Pacific Scallops"
+            />
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-row">
+              <h3>Smoky Beet Carpaccio</h3>
+              <span class="price">₹120</span>
+            </div>
+            <p>Thinly sliced roasted beets, goat cheese mousse, candied walnuts, and micro greens.</p>
+            <div class="tags">
+              <span class="tag">Vegetarian</span>
+            </div>
+          </div>
+        </article>
+
+         <article class="menu-card">
+          <div class="menu-card-img">
+            <img
+              src="Images/Dish Images/beef.png" alt="Pacific Scallops"
+            />
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-row">
+              <h3>Beef Bresaola</h3>
+              <span class="price">₹180</span>
+            </div>
+            <p>Thinly sliced roasted beets, goat cheese mousse, candied walnuts, and micro greens.</p>
+            <div class="tags">
+              <span class="tag">Vegetarian</span>
+            </div>
+          </div>
+        </article>
+
+         <article class="menu-card">
+          <div class="menu-card-img">
+            <img
+              src="Images/Dish Images/zuzzcinin.png" alt="Pacific Scallops"
+            />
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-row">
+              <h3>Zucchini Carpaccio recipe</h3>
+              <span class="price">₹150</span>
+            </div>
+            <p>Thinly sliced roasted beets, goat cheese mousse, candied walnuts, and micro greens.</p>
+            <div class="tags">
+              <span class="tag">Vegetarian</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-card">
+          <div class="menu-card-img">
+            <img
+              src="Images/Dish Images/lobster.png" alt="Pacific Scallops"
+            />
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-row">
+              <h3>Lobster Bisque</h3>
+              <span class="price">₹220</span>
+            </div>
+            <p>Slow-simmered lobster stock, cream, brandy, and topped with chive oil.</p>
+            <div class="tags">
+              <span class="tag">Seafood</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── MAINS ── -->
+  <section class="section" id="mains">
+    <div class="section-inner">
+      <span class="section-eyebrow">The Heart</span>
+      <h2 class="section-title">Main <span class="story">Courses</span> </h2>
+
+      <div class="menu-grid">
+        <article class="menu-card">
+          <div class="menu-card-img">
+            <img
+              src="Images/Dish Images/risootto.png" alt="Velvet Forest Risotto"
+            />
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-row">
+              <h3>Velvet Forest Risotto</h3>
+              <span class="price">₹220</span>
+            </div>
+            <p>Wild foraged chanterelles, truffle emulsion, and 24-month aged parmesan crisps.</p>
+            <div class="tags">
+              <span class="tag">Signature</span>
+              <span class="tag">Vegetarian</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-card">
+          <div class="menu-card-img">
+            <img
+              src="Images/Dish Images/lambrack.png" alt="Velvet Forest Risotto"
+            />
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-row">
+              <h3>Herb-Crusted Lamb Rack</h3>
+              <span class="price">₹420</span>
+            </div>
+            <p>New Zealand lamb, rosemary-dijon crust, roasted root vegetables, and red wine jus.</p>
+            <div class="tags">
+              <span class="tag">GF</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-card">
+          <div class="menu-card-img">
+            <img
+              src="Images/Dish Images/seabass.png" alt="Velvet Forest Risotto"
+            />
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-row">
+              <h3>Pan-Roasted Sea Bass</h3>
+              <span class="price">₹360</span>
+            </div>
+            <p>Chilean sea bass, saffron beurre blanc, fennel confit, and citrus segments.</p>
+            <div class="tags">
+              <span class="tag">Seafood</span>
+              <span class="tag">GF</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-card">
+          <div class="menu-card-img">
+            <img
+              src="Images/Dish Images/wagyu.png" alt="Velvet Forest Risotto"
+            />
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-row">
+              <h3>Wagyu Beef Tenderloin</h3>
+              <span class="price">₹580</span>
+            </div>
+            <p>A5 grade wagyu, truffle mashed potato, asparagus spears, and peppercorn sauce.</p>
+            <div class="tags">
+              <span class="tag">Premium</span>
+              <span class="tag">GF</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-card">
+          <div class="menu-card-img">
+            <img
+              src="Images/Dish Images/mushroom.png" alt="Velvet Forest Risotto"
+            />
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-row">
+              <h3>Wild Mushroom Ravioli</h3>
+              <span class="price">₹286</span>
+            </div>
+            <p>Handmade pasta, porcini and shiitake filling, sage brown butter, and shaved pecorino.</p>
+            <div class="tags">
+              <span class="tag">Vegetarian</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-card">
+          <div class="menu-card-img">
+            <img
+              src="Images/Dish Images/truffle.png" alt="Velvet Forest Risotto"
+            />
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-row">
+              <h3>Truffle Ravioli</h3>
+              <span class="price">₹250</span>
+            </div>
+            <p>Handmade pasta, porcini and shiitake filling, sage brown butter, and shaved pecorino.</p>
+            <div class="tags">
+              <span class="tag">Vegetarian</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── DESSERTS ── -->
+  <section class="section section-alt" id="desserts">
+    <div class="section-inner">
+      <span class="section-eyebrow">Sweet Finale</span>
+      <h2 class="section-title">Sizzling <span class="story">Desserts </span></h2>
+
+      <div class="menu-grid">
+        <article class="menu-card">
+          <div class="menu-card-img">
+            <img
+              src="Images/Dish Images/cocoadrink.png" alt="Nocturnal Cocoa"
+            />
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-row">
+              <h3>Nocturnal Cocoa</h3>
+              <span class="price">₹178</span>
+            </div>
+            <p>70% dark chocolate sphere, smoked sea salt, and bourbon vanilla bean ice cream.</p>
+            <div class="tags">
+              <span class="tag">Vegan Available</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-card">
+          <div class="menu-card-img">
+            <img
+              src="Images/Dish Images/pannacotta.png" alt="Panna Cotta"
+            />
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-row">
+              <h3>Citrus Panna Cotta</h3>
+              <span class="price">₹170</span>
+            </div>
+            <p>Silky vanilla bean panna cotta, yuzu gel, candied grapefruit, and pistachio crumble.</p>
+            <div class="tags">
+              <span class="tag">GF</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-card">
+          <div class="menu-card-img">
+            <img
+              src="Images/Dish Images/fruittart.png" alt="Fruit Tart"
+            />
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-row">
+              <h3>Seasonal Fruit Tart</h3>
+              <span class="price">₹185</span>
+            </div>
+            <p>Buttery shortcrust pastry, pastry cream, fresh seasonal fruits, and apricot glaze.</p>
+            <div class="tags">
+              <span class="tag">Vegetarian</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── DRINKS ── -->
+  <section class="section" id="drinks">
+    <div class="section-inner">
+      <span class="section-eyebrow">Curated Selection</span>
+      <h2 class="section-title">Chilled <span class="story"> Beverages </span></h2>
+
+      <div class="menu-grid">
+        <article class="menu-card">
+          <div class="menu-card-img">
+            <img
+              src="Images/Dish Images/redwinehd.png" alt="Red wine"
+            />
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-row">
+              <h3>Sommelier's Red</h3>
+              <span class="price">₹860</span>
+            </div>
+            <p>A rotating selection of the finest reds from our cellar, chosen to complement the season's menu.</p>
+            <div class="tags">
+              <span class="tag">Wine</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-card">
+          <div class="menu-card-img">
+            <img
+              src="Images/Dish Images/gardendrink.png" alt="Nocturnal Cocoa"
+            />
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-row">
+              <h3>Garden Elixir</h3>
+              <span class="price">₹120</span>
+            </div>
+            <p>Gin, elderflower, fresh cucumber, lime, and sparkling water with a rosemary sprig.</p>
+            <div class="tags">
+              <span class="tag">Cocktail</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-card">
+          <div class="menu-card-img">
+            <img
+              src="Images/Dish Images/coffee.png" alt="Nocturnal Cocoa"
+            />
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-row">
+              <h3>Artisan Espresso</h3>
+              <span class="price">₹180</span>
+            </div>
+            <p>Single-origin espresso from our local roasters, served with a dark chocolate truffle.</p>
+            <div class="tags">
+              <span class="tag">Non-Alcoholic</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CTA ── -->
+  <section class="section section-alt" style="text-align: center;">
+    <div class="section-inner">
+      <h2 class="section-title">Ready to Dine?</h2>
+      <p class="section-desc" style="margin-left: auto; margin-right: auto;">
+        Reserve your table today and let us take you on an unforgettable culinary journey.
+      </p>
+      <a href="reservation.html" class="btn-primary">Book a Table</a>
+    </div>
+  </section>
+
+</main>
+
+<!-- ── FOOTER ── -->
+<footer>
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <img class="footer-logo" src="Images/Main Images/GSLogo.png" alt="Golden Spoon Logo">
+        <p>Redefining the relationship between flavor, form, and feeling.</p>
+      </div>
+
+      <div class="socialmedia">
+        <h5>Follow Us</h5>
+        <div class="social-icons">
+          <a href="#" class="social-link"><img src="Images/Social Media Icons/ig.png" alt="Instagram"></a>
+          <a href="#" class="social-link"><img src="Images/Social Media Icons/x.png" alt="X / Twitter"></a>
+          <a href="#" class="social-link"><img src="Images/Social Media Icons/globe.png" alt="Website"></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h5>Navigate</h5>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="reservation.html">Reservations</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-hours">
+        <h5>Hours</h5>
+        <p>Tue - Thu: 5pm - 10pm</p>
+        <p>Fri - Sat: 5pm - 11pm</p>
+        <p>Sun: 11am - 9pm</p>
+      </div>
+
+      <p class="footer-copy">&copy; 2026 Golden Spoon. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
